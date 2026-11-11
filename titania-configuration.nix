@@ -30,4 +30,10 @@
       freecad
     ];
   };
+
+  # VirtualBox
+  virtualisation.virtualbox.host.enable = true;
+  users.extraGroups.vboxusers.members = [ "trilowy" ];
+  # Fix "VirtualBox can't operate in VMX root mode"
+  boot.kernelParams = [ "kvm.enable_virt_at_load=0" ];
 }
