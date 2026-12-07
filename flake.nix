@@ -2,8 +2,8 @@
   description = "A flake for my computers";
 
   inputs = {
-    # NixOS 26.05 stable
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    # NixOS 26.11 stable
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
   outputs = {
