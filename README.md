@@ -58,6 +58,12 @@ sudo nixos-rebuild boot --flake .#valora
 ```
 Et reboot.
 
+Pour mettre à jour sans OOM :
+
+```sh
+sudo nixos-rebuild switch --flake .#titania --cores 1
+```
+
 Pour update les packages :
 
 ```sh
